@@ -1,4 +1,4 @@
-import {useState} from "react";
+import {useLayoutEffect, useRef, useState} from "react";
 import {ArrowUpRight,ArrowLeft,Copy,MessageSquare} from "lucide-react";
 import {motion,AnimatePresence,useReducedMotion} from "framer-motion";
 import {Link} from "react-router-dom";
@@ -17,6 +17,14 @@ export default function ProjectBrief({defaultService=""}){
   const [status,setStatus]=useState("");
   const [opening,setOpening]=useState(false);
   const [consent,setConsent]=useState(false);
+  const answerRef=useRef(null);
+  const previousStep=useRef(step);
+  useLayoutEffect(()=>{
+    if(previousStep.current!==step){
+      answerRef.current?.focus({preventScroll:true});
+      previousStep.current=step;
+    }
+  },[step]);
   const update=(key,value)=>{setConsent(false);setData(d=>({...d,[key]:value}));};
   const serviceName=services.find(s=>s.id===data.Service)?.name || "Unsure";
   const questions=[
@@ -99,13 +107,13 @@ export default function ProjectBrief({defaultService=""}){
               <label className="chat-answer">
                 <span className="sr-only">{current[0]}</span>
                 {current[2]==="select" || current[2]==="service" ?
-                  <select value={data[current[1]]} onChange={e=>update(current[1],e.target.value)}>
+                  <select ref={answerRef} value={data[current[1]]} onChange={e=>update(current[1],e.target.value)}>
                     {current[2]==="select"?<><option>Email</option><option>Phone</option></>:
                       <><option value="">I’m not sure yet</option>{services.map(s=><option key={s.id} value={s.id}>{s.name}</option>)}</>}
                   </select>
                 : current[2]==="textarea" ?
-                  <textarea autoFocus required value={data[current[1]]} maxLength={650} rows={3} onChange={e=>update(current[1],e.target.value)}/>
-                : <input autoFocus type={current[2]} required={current[3]} maxLength={120}
+                  <textarea ref={answerRef} required value={data[current[1]]} maxLength={650} rows={3} onChange={e=>update(current[1],e.target.value)}/>
+                : <input ref={answerRef} type={current[2]} required={current[3]} maxLength={120}
                     value={data[current[1]]} onChange={e=>{e.target.setCustomValidity("");update(current[1],e.target.value)}}/>}
               </label>
               <div className="chat-actions">
