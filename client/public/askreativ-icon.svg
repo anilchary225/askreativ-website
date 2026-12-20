@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ASKreativ">
+  <rect width="240" height="240" rx="48" fill="#fff"/>
+  <g transform="translate(12 56)" fill="#223d96">
+    <path d="M7 103L55 17H70L118 103H96L63 40L28 103Z"/>
+    <path d="M207 17H144Q119 17 119 42Q119 67 143 67H181Q193 67 193 77Q193 87 182 87H120V103H186Q211 103 211 76Q211 51 185 51H148Q137 51 137 42Q137 33 148 33H207Z"/>
+    <path fill="#f45c24" d="M8 122H211V136H8Z"/>
+  </g>
+</svg>

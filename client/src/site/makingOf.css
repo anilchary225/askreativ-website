@@ -1,0 +1,21 @@
+.making {position:relative;width:100%;aspect-ratio:1;pointer-events:auto;color:var(--ink)}
+.making .draft-board {position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.making .guide,.making .sketch {stroke-dasharray:1 1}
+.making .service-studio {pointer-events:none}
+.making-steps {position:absolute;bottom:-16px;width:100%;display:grid;align-items:center;grid-template-columns:1fr 44px}
+.making-label {grid-area:1/1;font:450 12px/1.35 var(--type-display);text-align:center}
+.making-label b {font-weight:400;opacity:.65;margin-right:6px}
+.making .making-steps button {display:grid;place-items:center;background:none;border:0;width:44px;height:44px;cursor:pointer;color:inherit;margin:0;padding:0}
+.making .making-steps button:hover {transform:rotate(-28deg)}
+.detail-opening>.making {max-width:430px;justify-self:center}
+@media(max-width:800px){
+ .story .service-screen .service-stage {row-gap:34px}
+ .making-steps {bottom:-26px}
+}
+@media(max-width:750px){
+ .detail-opening>.making {grid-row:1;width:min(66vw,34svh);margin-bottom:22px}
+ .detail-opening .making .service-studio {width:100%}
+}
+.static-proof .draft-board {width:100%;height:100%}
+.static-proof :is(.guide,.sketch,.stylus) {display:none}
+.static-proof .proof {color:var(--ink)}

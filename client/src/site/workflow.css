@@ -1,0 +1,34 @@
+.workflow {display:flex;flex-direction:column;justify-content:center;align-items:center;isolation:isolate}
+.wf-screen {display:block;width:100%;height:auto;flex:none;}
+.wf-controls {display:flex;align-items:center;justify-content:center;gap:4px}
+.workflow .wf-controls button {display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:none;border-radius:50%;cursor:pointer;color:inherit;background:none;font:500 14px/1 var(--type-display);text-decoration:none}
+.workflow .wf-controls button[aria-pressed=true] {background:var(--ink);color:var(--paper);box-shadow:inset 0 0 0 7px var(--paper)}
+.workflow .wf-controls button:hover {color:var(--brand-orange)}
+.workflow .wf-controls button svg {width:15px;height:15px}
+.wf-description {font:450 12px/1.4 var(--type-display);text-align:center;min-height:34px}
+.workflow[data-playing=true] .wf-description:after {display:block;content:"";height:2px;margin:6px auto 0;background:var(--brand-orange);width:28px}
+@media(max-width:800px){
+ .story .service-screen .service-art:has(.workflow),.detail-opening>.workflow {width:min(86vw,37svh,350px)}
+ .story .service-screen .service-stage:has(.workflow) {row-gap:18px}
+ .workflow {aspect-ratio:auto}
+}
+@media(prefers-reduced-motion:no-preference){
+ .workflow[data-playing=true] .wf-drag {animation:wf-drag 1.8s ease-in-out both}
+ .workflow[data-playing=true] .wf-cursor {animation:wf-cursor 1s ease both}
+ .workflow[data-playing=true] .wf-arrive {animation:wf-arrive .65s ease-out both}
+ .workflow[data-playing=true] .wf-response {animation:wf-arrive .55s .88s ease-out both}
+ .workflow[data-playing=true] .wf-tap {animation:wf-tap 1.9s ease-in-out both}
+ .workflow[data-playing=true] .wf-car {animation:wf-car 2.85s ease-in-out both}
+ @keyframes wf-arrive {from{opacity:0;transform:translateY(18px)}}
+ @keyframes wf-drag {0%,15%{transform:translate(-134px,-26px) scale(.74)}90%{transform:translate(0,3px)}}
+ @keyframes wf-cursor {from{transform:translate(54px,29px)} 80%{transform:scale(.8)}}
+ @keyframes wf-car {to{transform:translateX(225px)}}
+ @keyframes wf-tap {0%,25%{transform:translate(-63px,-51px)}80%{opacity:1}100%{opacity:0}}
+}
+.wf-code {opacity:0}
+@media(prefers-reduced-motion:no-preference){
+ .workflow[data-playing=true] .wf-code {animation:code-preview 1.42s ease both}
+ .workflow[data-playing=true] .wf-build {animation:wf-arrive .46s 1.34s both}
+ .workflow[data-playing=true] .wf-device {animation:wf-arrive .46s 1.86s both}
+ @keyframes code-preview {0%,87%{opacity:1}100%{opacity:0}}
+}

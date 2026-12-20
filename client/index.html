@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      try {
+        const consent = document.cookie.split('; ').find(value => value.startsWith('askreativ-consent='));
+        const saved = consent && JSON.parse(decodeURIComponent(consent.slice('askreativ-consent='.length)));
+        const sessionTheme = sessionStorage.getItem('askreative-session-theme');
+        const day = sessionTheme ? sessionTheme === 'day' :
+          saved?.version === 1 && saved.preferences === true && localStorage.getItem('askreative-theme') === 'day';
+        document.documentElement.classList.toggle('dark', !day);
+        document.documentElement.style.colorScheme = day ? 'light' : 'dark';
+      } catch {}
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    </script>
+    <style>
+      html,body{margin:0;background:#000;color:#fff}
+      html:not(.dark),html:not(.dark) body{background:#fff;color:#111a35}
+      #root > .initial-content{display:none!important}
+    </style>
+    <noscript><style>
+      #root > .initial-content{display:block!important;padding:clamp(24px,6vw,90px);font:16px/1.6 Arial,sans-serif;box-sizing:border-box}
+      #root > .initial-content a{color:inherit}
+    </style></noscript>
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/svg+xml" href="/askreativ-icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

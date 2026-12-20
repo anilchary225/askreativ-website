@@ -1,0 +1,62 @@
+.journey,.company-about {
+  color:var(--ink);
+  background:var(--paper);
+  padding:clamp(40px,5vw,80px) var(--site-gutter);
+  font:400 var(--type-body)/1.5 var(--type-reading);
+}
+.journey {background:var(--paper)}
+.company-about {background:#fff}
+.dark .journey {background:#000}
+.dark .company-about {background:black}
+.company-layout {
+  margin:auto;
+  max-width:1010px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:clamp(28px,7vw,112px);
+}
+.company-copy {max-width:430px}
+.company-copy h2 {font:550 var(--type-heading)/1.4 var(--type-display);margin:0 0 14px}
+.company-copy h3,.company-copy dt {font:500 var(--type-label)/1.5 var(--type-display)}
+.company-copy h3,.company-copy a {display:inline-flex;align-items:center;gap:8px}
+.company-copy h3 svg,.company-copy a svg {color:var(--brand-orange)}
+.company-copy p {margin:0 0 12px}
+.company-copy ol,.company-copy dl {padding:0;margin:22px 0;list-style:none}
+.company-copy dl>div,.journey-step {border-top:1px solid var(--rule);padding:14px 0}
+.company-copy dl>div {display:grid;grid-template-columns:78px 1fr;gap:12px}
+.company-copy dd {margin:0}
+.journey-step {position:relative}
+.journey-step p {margin:4px 0 0}
+.journey-step i {position:absolute;top:-1px;left:0;height:1px;width:100%;background:var(--brand-orange);transform-origin:left}
+.journey-figure {position:relative;aspect-ratio:8.2/5.2;min-width:0;pointer-events:none}
+.journey-figure>div {position:absolute!important;inset:0}
+.journey-still {display:flex;align-items:center;justify-content:space-around}
+.journey-still::before {content:"";position:absolute;inset:50% 12% auto;height:1px;background:var(--brand-orange)}
+.journey-still svg {position:relative;background:var(--paper);padding:12px;box-sizing:content-box}
+.dark .journey-still svg {background:#000}
+.company-actions {display:flex;gap:24px;flex-wrap:wrap}
+.brand-drawing {
+  display:grid;
+  place-items:center;
+  min-width:0;
+  aspect-ratio:1.45;
+  background:radial-gradient(circle at center,color-mix(in srgb,var(--ink) 15%,transparent) .7px,transparent 1px) center/16px 16px;
+}
+.brand-drawing {position:relative;isolation:isolate}
+.brand-assembly {position:relative;width:81%;aspect-ratio:882/152}
+.draw-lines,.draw-original {position:absolute;inset:0;width:100%;height:100%}
+.draw-lines {overflow:visible;opacity:0;color:var(--ink)}
+.draw-rule,.draw-sketch,.draw-contour {stroke-dasharray:1 1}
+.draw-measure {color:var(--brand-blue)}
+.dark .draw-measure {color:#abbcff}
+.draw-measure text {fill:currentColor;stroke:none;text-anchor:middle;font:22px monospace}
+@media(max-width:760px){
+  .company-layout {grid-template-columns:100%;max-width:430px;gap:20px}
+  .brand-drawing {grid-row:1;aspect-ratio:2.4}
+  .journey-figure {width:92%;margin:auto}
+  .company-copy dl>div {grid-template-columns:64px 1fr}
+}
+
+:where(.journey,.company-about,.home-clients,.home-stats,.city-hero,.service-screen)[tabindex="-1"]:focus {outline:none}
+.principle-tabs {display:none}

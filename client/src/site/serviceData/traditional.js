@@ -1,0 +1,170 @@
+export const traditionalServiceData = {
+  id: "traditional",
+  accent: "#d96b27",
+  accentSoft: "rgba(217, 107, 39, 0.14)",
+  bgVariant: "silk",
+  hero: {
+    eyebrow: "Traditional & Outdoor Marketing",
+    headline: "They drove past your hoarding. How do you turn a glance into an enquiry?",
+    highlightWord: "enquiry?",
+    summary:
+      "Outdoor hoardings, newspaper ads, brochures, and event campaigns still command unmatched local trust—when the message is readable in three seconds and connected to a trackable QR code, phone line, or search phrase.",
+    primaryCta: "Plan an offline campaign",
+    secondaryCta: "Try the billboard & print preview",
+    heroPreviewTitle: "Offline-to-Online Bridge",
+    heroPreviewModes: [
+      {
+        id: "outdoor",
+        label: "Outdoor & Hoardings",
+        metric: "3-sec read",
+        metricSub: "Built for 40–60 km/h viewing distance",
+        points: [
+          "Bold 5–7 word headline with high-contrast legibility",
+          "Single memorable brand hook or local landmark cue",
+          "Weatherproof print specs & vendor-ready artwork",
+        ],
+      },
+      {
+        id: "print",
+        label: "Print & Collateral",
+        metric: "Press-ready",
+        metricSub: "Brochures, flyers & newspaper ads",
+        points: [
+          "CMYK-calibrated PDFs with exact bleed and crop marks",
+          "Structured service & pricing hierarchy people keep",
+          "Consistent typography matching your website",
+        ],
+      },
+      {
+        id: "bridge",
+        label: "QR & Tracking",
+        metric: "Measurable",
+        metricSub: "Connect street views to digital actions",
+        points: [
+          "Dynamic QR codes routed to campaign landing pages",
+          "Dedicated enquiry numbers & WhatsApp triggers",
+          "Compare scan & call spikes by locality",
+        ],
+      },
+    ],
+  },
+  challenges: {
+    eyebrow: "Recognise the gap",
+    heading: "Why offline campaigns often fail to pay back",
+    intro: "Select a common print or outdoor issue to see how we solve it.",
+    items: [
+      {
+        id: "cluttered-board",
+        tag: "Legibility",
+        problem: "Your hoarding lists six services, three phone numbers, and paragraphs nobody can read from the road.",
+        cause: "Treating a 20-foot outdoor board like a brochure crowds the layout and loses drivers in two seconds.",
+        deliverable: "Distance-tested outdoor layouts with one clear promise, high-contrast type, and a single action.",
+      },
+      {
+        id: "no-tracking",
+        tag: "Attribution",
+        problem: "You spent on flyers or newspaper ads, but have no idea how many calls actually came from them.",
+        cause: "Sending offline readers to a generic homepage with no dedicated QR link or campaign keyword.",
+        deliverable: "Offline-to-online integration using trackable QR codes, short URLs, and dedicated landing pages.",
+      },
+      {
+        id: "print-mismatch",
+        tag: "Brand Trust",
+        problem: "Printed brochures and event standees look dated compared to your website and social ads.",
+        cause: "Local printers designing layouts from scratch without your brand guidelines.",
+        deliverable: "Unified print design across brochures, flyers, newspaper ads, and event booths.",
+      },
+    ],
+  },
+  approach: {
+    eyebrow: "How we solve it",
+    heading: "Physical presence engineered to feed your digital funnel",
+    summary:
+      "We design outdoor hoardings, print collateral, and local event campaigns with the same strategic discipline as digital ads—clear hierarchy, calibrated print production, and measurable QR/landing-page handoffs.",
+    pillars: [
+      {
+        title: "Distance & format-first design",
+        detail: "A roadside hoarding, a newspaper half-page, and an A5 flyer each have different reading speeds—we compose specifically for each.",
+      },
+      {
+        title: "Print-vendor ready execution",
+        detail: "Every file ships in CMYK with proper resolution, bleed, and trim marks so printers reproduce your colours accurately.",
+      },
+      {
+        title: "Offline-to-online tracking",
+        detail: "Every flyer, standee, and hoarding can carry a trackable QR code or WhatsApp link tied to a focused mobile page.",
+      },
+    ],
+  },
+  scope: {
+    eyebrow: "What is included",
+    heading: "Outdoor, print, event, and offline-to-online deliverables",
+    intro: "Filter or expand any format to see what our team prepares.",
+    categories: [
+      { id: "all", label: "All formats" },
+      { id: "outdoor", label: "Outdoor & Events" },
+      { id: "print", label: "Print & Editorial" },
+      { id: "bridge", label: "Offline-to-Online" },
+    ],
+    items: [
+      { id: "outdoor-ads", category: "outdoor", title: "Outdoor advertising", summary: "Transit, pole kiosks, unipoles, and retail fascia creative.", deliverable: "Scalable large-format artwork with viewing-distance contrast checks." },
+      { id: "hoardings", category: "outdoor", title: "Hoardings", summary: "High-impact billboard concepts built for 3-second comprehension.", deliverable: "Print-ready large-format files and placement mockup previews." },
+      { id: "events", category: "outdoor", title: "Event promotions", summary: "Backdrops, roll-up standees, stall graphics, and launch kits.", deliverable: "Complete booth visual kit and handout collateral." },
+      { id: "brochures", category: "print", title: "Brochures", summary: "Bi-fold, tri-fold, and multi-page company or product catalogues.", deliverable: "Press-ready CMYK PDFs with fold/bleed guides." },
+      { id: "flyers", category: "print", title: "Flyers", summary: "Targeted local inserts and door-drop promotional sheets.", deliverable: "Clean offer-led layouts with QR or phone response hooks." },
+      { id: "newspaper", category: "print", title: "Newspaper advertising", summary: "Quarter, half, and full-page print ads calibrated for newsprint.", deliverable: "Ink-density-safe artwork tuned for newspaper reproduction." },
+      { id: "print-design", category: "print", title: "Print design", summary: "Posters, tent cards, certificates, and packaging inserts.", deliverable: "Consistent print templates ready for any local press." },
+      { id: "local-campaigns", category: "bridge", title: "Local campaigns", summary: "Hyper-local neighbourhood visibility aligned with store openings or offers.", deliverable: "Coordinated offline + local digital creative kit." },
+      { id: "o2o", category: "bridge", title: "Offline-to-online integration", summary: "QR codes, short links, and mobile landing pages for print campaigns.", deliverable: "Trackable QR assets + fast mobile enquiry page." },
+    ],
+  },
+  process: {
+    eyebrow: "Our working process",
+    heading: "From campaign goal to press-ready files",
+    intro: "A straightforward workflow so print deadlines are never missed.",
+    steps: [
+      { phase: "01 / Placement & Audience Brief", title: "Confirm format, dimensions, and viewing context", body: "We gather exact printer specifications, hoarding sizes, campaign dates, and the single action you want people to take.", involvement: "Share printer specs & campaign locations" },
+      { phase: "02 / Concept & Copy Hierarchy", title: "Craft a headline that reads fast", body: "We design the layout around your offer, contrast, and QR/contact hook, testing legibility at actual scale.", involvement: "Approve headline and layout direction" },
+      { phase: "03 / QR & Landing Alignment", title: "Connect the offline piece to a fast mobile page", body: "We generate trackable QR codes and align your website or WhatsApp entry point with the campaign offer.", involvement: "Test QR scan on your phone" },
+      { phase: "04 / Press-Ready Handover", title: "Deliver CMYK master files for print", body: "We export print-verified PDFs/TIFFs with bleed and trim marks ready for your vendor.", involvement: "Forward final files to your printer" },
+    ],
+  },
+  outcomes: {
+    eyebrow: "Expected business outcomes",
+    heading: "What improves when offline and online work together",
+    intro: "Clearer outdoor creative and QR tracking turn passive impressions into measurable local enquiries.",
+    disclaimer: "Illustrative benchmark only — results depend on placement footfall, offer, and seasonality.",
+    metrics: [
+      { label: "3-second headline legibility", before: 36, after: 94, note: "Bold contrast and concise 5–7 word messaging" },
+      { label: "Offline-to-online attribution", before: 15, after: 86, note: "Dedicated QR codes & campaign landing pages" },
+      { label: "Print-to-digital brand match", before: 42, after: 95, note: "Unified colours, fonts, and offer framing" },
+    ],
+    howMeasured: [
+      "QR code scans by campaign placement and date",
+      "Direct landing-page visits and form/WhatsApp actions",
+      "Dedicated campaign phone call volume",
+      "Direct brand-name searches during campaign weeks",
+    ],
+  },
+  whyAskreativ: {
+    eyebrow: "Why ASKreativ",
+    heading: "One team for your street presence and your digital funnel",
+    points: [
+      { title: "Print + digital together", detail: "Your hoarding, brochure, and website landing page are designed by the same team so the message never breaks." },
+      { title: "Press-accurate files", detail: "We deliver CMYK-safe, bleed-checked artwork so printers don’t introduce last-minute surprises." },
+      { title: "Built for real visibility", detail: "We test contrast and type size for distance and newsprint—not just backlit screens." },
+      { title: "Measurable handoff", detail: "Every offline piece can plug directly into your website, SEO, or WhatsApp automation." },
+    ],
+  },
+  relatedIds: ["branding", "marketing", "web", "seo"],
+  faqs: [
+    ["Do you handle printing and hoarding media buying, or design & strategy?", "We focus on campaign strategy, creative design, print-ready artwork, and offline-to-online QR/landing page integration, and can coordinate with your chosen print or media vendors."],
+    ["What specifications do you need before designing a hoarding or newspaper ad?", "The exact width and height, bleed requirements, colour mode (CMYK), and file format requested by your media vendor or publication."],
+    ["How do QR codes on hoardings work if people are driving?", "For fast-moving traffic, hoardings rely on a short, memorable brand/offer line; QR codes work best at traffic signals, bus shelters, brochures, flyers, packaging, and event standees where people pause."],
+    ["Can you design brochures and flyers in multiple languages?", "Yes. We can typeset print collateral cleanly in English and regional languages once final translated copy is approved."],
+    ["How fast can print creatives be turned around?", "Single flyers or newspaper ads typically take 3 to 5 business days; multi-page brochures or full event kits take 1 to 2 weeks."],
+    ["Do we get the editable source files?", "Yes, you receive both press-ready PDFs and editable source files."],
+    ["Can you build the landing page that the QR code opens?", "Yes—our web team builds fast, mobile-first campaign pages matched directly to your print creative."],
+    ["What affects the cost of a traditional marketing design project?", "The number of formats/sizes, brochure page count, custom photography/illustration needs, and whether a matching digital landing page is included."],
+  ],
+};

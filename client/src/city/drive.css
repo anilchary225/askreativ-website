@@ -1,0 +1,48 @@
+.city-canvas.driving {pointer-events:none}
+.drive-ui {position:absolute;inset:0;z-index:7;pointer-events:none;user-select:none;touch-action:none;--edge:max(16px,env(safe-area-inset-left));--base:max(18px,env(safe-area-inset-bottom));--top:max(16px,env(safe-area-inset-top))}
+.drive-ui :is(button,.drive-map,.drive-speed,.drive-notice) {
+  color:var(--ink);background:color-mix(in srgb,var(--paper) 91%,transparent);border:1px solid #9badc455;
+  border-radius:14px;box-shadow:0 4px 18px #0002;font-size:13px;
+}
+.drive-ui button {display:flex;align-items:center;justify-content:center;gap:6px;min-width:44px;height:44px;padding:0 12px;cursor:pointer;pointer-events:auto;touch-action:none;-webkit-touch-callout:none}
+.drive-ui button:active {background:var(--brand-orange);color:var(--brand-ink)}
+.drive-bar,.drive-pad {display:flex;gap:8px;position:absolute;left:var(--edge);top:var(--top)}
+.drive-map {position:absolute;top:calc(var(--top) + 54px);left:var(--edge);text-align:center;padding:6px;background:var(--overlay-bg,#08132aea)!important;color:white!important;width:clamp(112px,14vw,174px)}
+.drive-map svg{width:100%}
+.drive-ui .drive-speed,.drive-notice {position:absolute;left:50%;transform:translateX(-50%);text-align:center;padding:9px 18px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.drive-notice {top:var(--top)}
+.drive-notice:empty {display:none}
+.drive-speed {bottom:var(--base)}
+.drive-speed b {font-size:25px}
+.drive-speed small {display:block}
+.drive-pad {display:none;bottom:var(--base);top:auto}
+.pedals {left:auto;right:max(16px,env(safe-area-inset-right))}
+.drive-pad button {border-radius:50%;width:clamp(48px,14vw,70px);height:clamp(48px,14vw,70px)}
+.pedals button:last-child {background:#ffd498;color:#08132a}
+.pedals button:last-child:active{background:#ffab3e}
+@media (any-pointer:coarse),(max-width:900px) {
+  .drive-pad {display:flex}
+  .drive-speed small {display:none}
+  .drive-ui .drive-speed {padding:5px 9px}
+  .drive-speed b {font-size:18px}
+}
+@media(max-width:640px) {
+  .drive-notice {top:calc(var(--top) + 56px);right:12px;left:auto;transform:none;white-space:normal;max-width:calc(100% - 150px);padding:6px 9px}
+  .drive-speed {bottom:calc(var(--base) + 72px)}
+}
+@media(max-height:480px){
+  .drive-ui .drive-map {width:84px;font-size:11px}
+  .drive-pad button {width:52px;height:52px}
+  .drive-speed {bottom:var(--base)}
+}
+@media(min-width:641px) {
+  .drive-ui .drive-speed {left:auto;right:var(--edge);transform:none}
+  .drive-notice {top:calc(var(--top) + 52px)}
+}
+@media(min-width:641px) and (any-pointer:coarse), (min-width:641px) and (max-width:900px) {
+  .drive-ui .drive-speed {bottom:calc(var(--base) + 78px)}
+}
+@media(max-width:360px) {
+  .drive-bar {gap:4px;left:8px}
+  .drive-ui .drive-bar button {padding:0 8px}
+}
