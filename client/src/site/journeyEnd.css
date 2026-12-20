@@ -104,6 +104,7 @@
  @keyframes industry-in {from{opacity:.4;transform:translateX(12px)}}
 }
 @media(max-width:800px){
+ .journey-footer.journey-end .footer-main {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px 18px}
  .chapter-grid {grid-template-columns:minmax(0,1fr);max-width:470px;gap:32px}
  .journey-footer>div:first-child {display:grid;grid-template-columns:1fr 1fr}
  .journey-footer a {overflow-wrap:anywhere}

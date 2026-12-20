@@ -239,7 +239,7 @@ function FAQ(){
 export function CompactFooter(){
   return <footer className="journey-footer journey-end">
     <DigitFireCanvas/>
-    <div><div><img src="/askreativ-logo.webp" width="882" height="152" alt="ASKreativ Global Solutions"/><p>Hyderabad, India</p>
+    <div className="footer-main"><div><img src="/askreativ-logo.webp" width="882" height="152" alt="ASKreativ Global Solutions"/><p>Hyderabad, India</p>
       <a href="mailto:helloaskreativ@gmail.com"><Mail size={16} aria-hidden="true"/> helloaskreativ@gmail.com</a>
       <a href="tel:+919666976611"><Phone size={16} aria-hidden="true"/> +91 96669 76611</a>
     </div>
