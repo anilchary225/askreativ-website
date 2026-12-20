@@ -4,6 +4,7 @@ import {resolve} from "node:path";
 import {headTags,absolute,faqs,routes,offerings,notFound} from "../src/site/seo.js";
 import {site,metadata,redirects} from "../src/site/seo.config.js";
 import {policies} from "../src/site/policies.js";
+import {homeSearchQuestions,searchIntents} from "../src/site/searchIntents.js";
 
 const escape=value=>String(value).replaceAll("&","&amp;").replaceAll('"',"&quot;").replaceAll("<","&lt;").replaceAll(">","&gt;");
 const pages=new Map(routes.map(page=>[page.path,page]));
@@ -46,7 +47,9 @@ const discovery={
       (p.path==="/"?"weekly":p.id?"monthly":"yearly")+'</changefreq><priority>'+(p.path==="/"?"1.0":p.id?"0.8":p.path==="/contact"?"0.7":"0.4")+'</priority></url>'),"</urlset>",""]),
   "/llms.txt":lines(["# "+site.name,"","> "+metadata["/"][1],"","Based in "+site.location+". Contact "+site.email+" or "+site.phone+".",
     "","## Services","",...routes.filter(p=>p.id).map(p=>"- ["+p.name+"]("+absolute(p.path)+"): "+p.description),
-    "","## Company and policies","",...routes.filter(p=>!p.id).map(p=>"- ["+p.name+"]("+absolute(p.path)+"): "+metadata[p.path][1]),""])
+    "","## Company and policies","",...routes.filter(p=>!p.id).map(p=>"- ["+p.name+"]("+absolute(p.path)+"): "+metadata[p.path][1]),
+    "","## Common questions","",...homeSearchQuestions.map(([,q,a])=>"- **"+q+"** "+a),
+    ...routes.filter(p=>p.id).flatMap(p=>(searchIntents[p.id]?.questions ?? []).map(([q,a])=>"- **"+q+"** "+a+" ["+p.name+"]("+absolute(p.path)+")")),""])
 };
 
 function middleware(preview,server){

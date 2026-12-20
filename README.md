@@ -54,7 +54,8 @@ GitHub Actions runs the build and SEO checks on pull requests and pushes to `mai
 - [Technical overview](docs/TECHNICAL_OVERVIEW.md)
 - [Product overview](docs/PRODUCT_OVERVIEW.md)
 - [Website content reference](docs/WEBSITE_CONTENT.md)
-- [SEO and AEO](docs/SEO.md)
+- [SEO, GEO and AEO search strategy](docs/SEARCH_STRATEGY.md)
+- [SEO implementation and checks](docs/SEO.md)
 - [Corporate site plan](docs/CORPORATE_SITE_PLAN.md)
 - [City asset notes](docs/askreative-city-assets.md)
 

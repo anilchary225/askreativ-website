@@ -41,7 +41,7 @@ curl -sS http://127.0.0.1:4183/company-policy
 curl -I http://127.0.0.1:4183/careers
 ```
 
-Expect 15 public pages, 79 FAQ pairs and a 404 for the removed careers page. Open /sitemap and follow a service link. In View Page Source check one title of 50–60 characters, a description of 150–160 characters, one H1, canonical, robots, Open Graph, Twitter tags and application/ld+json. In browser developer tools check that the head changes on internal navigation.
+Expect 15 public pages, 98 FAQ pairs and a 404 for the removed careers page. Open /sitemap and follow a service link. In View Page Source check one title of 50–60 characters, a description of 150–160 characters, one H1, canonical, robots, Open Graph, Twitter tags and application/ld+json. In browser developer tools check that the head changes on internal navigation.
 
 For independent validation paste the public HTML into https://validator.schema.org/. Check Organization and WebSite on home, Service on each offering, FAQPage on home and services, and BreadcrumbList on interior routes. Compare FAQ answers with the expanded questions. Check /robots.txt, /sitemap.xml and /llms.txt on the deployed host before submitting the sitemap. Automated tests check local output and cannot confirm indexing or citations.
 

@@ -1,3 +1,5 @@
+import {homeSearchQuestions} from "./searchIntents.js";
+
 // Keyed by the same service IDs as the homepage and contact routes.
 export const handoffs = {
   branding: ["A new offer and a customer profile", "A visual identity and message for the offer", "web", "Apply the same promise to the landing page."],
@@ -32,6 +34,7 @@ export const industries = [
 ];
 
 export const questions = [
+  ["Services and business growth",homeSearchQuestions],
   ["Choosing a service",[
     ["start","Which service should I start with?","If people can’t find you, look at search visibility and promotion. If they visit but leave, check the offer and enquiry form. If requests go unanswered, start with the handover to sales."],
     ["startup","Can a new business start with just one service?","Yes. For a first launch, a clear identity or a single page explaining your offer may be enough. Share your launch date and what you already have."],

@@ -5,6 +5,7 @@ import { guides } from "../city/officeGuide";
 import { briefs } from "./serviceBriefs";
 import { examples } from "./serviceJourney";
 import { services } from "./catalog";
+import {searchIntents} from "./searchIntents.js";
 import { Reveal } from "./Motion";
 import ServiceLab from "./ServiceLab";
 import { CompactFooter } from "./JourneyEnd";
@@ -67,7 +68,7 @@ function ServiceExperience({ config }) {
         <OutcomesSection data={data} />
         <WhySection data={data} />
         <RelatedServices relatedIds={data.relatedIds} />
-        <ServiceFAQ faqs={data.faqs} />
+        <ServiceFAQ faqs={[...(searchIntents[data.id]?.questions ?? []), ...data.faqs]} />
         <ServiceCTA serviceId={data.id} />
       </article>
       <CompactFooter />

@@ -1,6 +1,7 @@
 import {pages,services} from "./catalog.js";
 import {questions} from "./journeyData.js";
 import {metadata,site} from "./seo.config.js";
+import {searchIntents} from "./searchIntents.js";
 import {aiServiceData} from "./serviceData/ai.js";
 import {webServiceData} from "./serviceData/web.js";
 import {brandingServiceData} from "./serviceData/branding.js";
@@ -17,7 +18,7 @@ export const absolute=path=>new URL(path,site.origin).href;
 export const notFound={name:"Page not found"};
 export function faqs(page){
   if(page.path==="/") return questions.flatMap(([,items])=>items.map(([,q,a])=>[q,a]));
-  return offerings[page.id]?.faqs ?? [];
+  return [...(searchIntents[page.id]?.questions ?? []), ...(offerings[page.id]?.faqs ?? [])];
 }
 
 export function structuredData(page){
@@ -35,6 +36,11 @@ export function structuredData(page){
   }
   if(page.id) graph.push({"@type":"Service","@id":url+"#service",name:page.name,serviceType:page.name,
     description:metadata[page.id][1],url,provider:{"@type":"Organization",...org,name:site.name,url:absolute("/")}});
+  const intent=searchIntents[page.id || page.path];
+  if(intent) graph.push({"@type":"WebPage","@id":url+"#webpage",url,
+    name:metadata[page.id || page.path][0],description:metadata[page.id || page.path][1],
+    inLanguage:"en-IN",keywords:intent.keywords,
+    about:{"@id":page.id?url+"#service":org["@id"]}});
   const items=faqs(page);
   if(items.length) graph.push({"@type":"FAQPage","@id":url+"#faq",mainEntity:items.map(([name,text])=>({
     "@type":"Question",name,acceptedAnswer:{"@type":"Answer",text}
