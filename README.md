@@ -44,7 +44,7 @@ Open [http://localhost:5001](http://localhost:5001). The API exposes `/api/healt
 
 ## Deployment
 
-For Vercel, import the repository and set the project root to `client`, framework preset to Vite, build command to `npm run build` and output directory to `dist`. The included `client/vercel.json` enables clean URLs for generated route files. The Express API can be hosted separately if needed.
+For Vercel, import the repository and set the project root to `client`, framework preset to Vite, build command to `npm run build` and output directory to `dist`. The included `client/vercel.json` rewrites page slugs to generated HTML while retaining the exact `.html` URL for Google Search Console verification. Update its rewrites when adding pages. The Express API can be hosted separately if needed.
 
 GitHub Actions runs the build and SEO checks on pull requests and pushes to `main`.
 

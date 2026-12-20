@@ -1,4 +1,20 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/company-policy", "destination": "/company-policy.html" },
+    { "source": "/company-guidelines", "destination": "/company-guidelines.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+    { "source": "/terms-and-conditions", "destination": "/terms-and-conditions.html" },
+    { "source": "/sitemap", "destination": "/sitemap.html" },
+    { "source": "/graphic-design-services-hyderabad", "destination": "/graphic-design-services-hyderabad.html" },
+    { "source": "/website-development-services-hyderabad", "destination": "/website-development-services-hyderabad.html" },
+    { "source": "/seo-services-hyderabad", "destination": "/seo-services-hyderabad.html" },
+    { "source": "/social-media-marketing-services-hyderabad", "destination": "/social-media-marketing-services-hyderabad.html" },
+    { "source": "/traditional-marketing-services-hyderabad", "destination": "/traditional-marketing-services-hyderabad.html" },
+    { "source": "/mobile-app-development-services-hyderabad", "destination": "/mobile-app-development-services-hyderabad.html" },
+    { "source": "/erp-management-systems-hyderabad", "destination": "/erp-management-systems-hyderabad.html" },
+    { "source": "/ai-automation-services-hyderabad", "destination": "/ai-automation-services-hyderabad.html" }
+  ]
 }
