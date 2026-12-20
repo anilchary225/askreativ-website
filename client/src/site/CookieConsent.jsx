@@ -2,6 +2,7 @@ import {createContext,useContext,useEffect,useRef,useState} from "react";
 import {Link} from "react-router-dom";
 import {ArrowRight} from "lucide-react";
 import {clearPreferences,readConsent,writeConsent} from "./consentStorage";
+import {syncTagManager} from "./tagManager";
 
 const Consent=createContext(null);
 export const useCookieConsent=()=>useContext(Consent);
@@ -10,14 +11,18 @@ export function CookieProvider({children}){
   const [choice,setChoice]=useState(readConsent);
   const [managing,setManaging]=useState(false);
   const [draft,setDraft]=useState(false);
+  const [draftAnalytics,setDraftAnalytics]=useState(false);
   const [exiting,setExiting]=useState(false);
   const [hasScrolled,setHasScrolled]=useState(false);
   const exitTimer=useRef(null);
   const dialog=useRef(null);
   const preferences=choice?.preferences===true;
+  const analytics=choice?.analytics===true;
+  const needsChoice=!choice || choice.version<2;
+  useEffect(()=>{syncTagManager(analytics);},[analytics]);
   useEffect(()=>{if(!preferences)clearPreferences();},[preferences]);
   useEffect(()=>{
-    if(choice || hasScrolled)return;
+    if(!needsChoice || hasScrolled)return;
     // Route transitions and scroll restoration can emit scroll events on refresh.
     // Listen for deliberate scrolling gestures instead.
     let touchY=null;
@@ -45,7 +50,7 @@ export function CookieProvider({children}){
       window.removeEventListener("touchmove",touchMove);
       window.removeEventListener("keydown",key);
     };
-  },[choice,hasScrolled]);
+  },[needsChoice,hasScrolled]);
   useEffect(()=>()=>clearTimeout(exitTimer.current),[]);
   useEffect(()=>{
     const element=dialog.current;
@@ -53,39 +58,40 @@ export function CookieProvider({children}){
     if(!managing&&element.open)element.close();
   },[managing]);
   function slideBannerDown(){
-    if(choice || exiting)return;
+    if(!needsChoice || exiting)return;
     setExiting(true);
     clearTimeout(exitTimer.current);
     exitTimer.current=setTimeout(()=>setExiting(false),850);
   }
-  function save(allow){
+  function save(allow,allowAnalytics){
     slideBannerDown();
-    writeConsent(allow);
+    writeConsent(allow,allowAnalytics);
     if(!allow)clearPreferences();
-    setChoice({version:1,preferences:allow});
+    setChoice({version:2,preferences:allow,analytics:allowAnalytics});
     setManaging(false);
   }
-  function openSettings(){slideBannerDown();setDraft(preferences);setManaging(true);}
+  function openSettings(){slideBannerDown();setDraft(preferences);setDraftAnalytics(analytics);setManaging(true);}
   return <Consent.Provider value={{preferences,openSettings}}>
     {children}
-    {((hasScrolled && !choice && !managing) || exiting) && <section className={`cookie-banner${exiting?" cookie-banner-exiting":""}`} aria-label="Cookie choices" inert={exiting ? true : undefined}>
+    {((hasScrolled && needsChoice && !managing) || exiting) && <section className={`cookie-banner${exiting?" cookie-banner-exiting":""}`} aria-label="Cookie choices" inert={exiting ? true : undefined}>
       <div className="cookie-banner-content">
         <h2>Your cookie choices</h2>
-        <p>A necessary cookie remembers your choice for up to 180 days. Your theme stays set in the current tab. With your permission, we also store your theme and city sound settings for future visits. Choose Required only to skip optional storage, change your choice through Cookie settings in the footer, or clear site data in your browser settings. <Link to="/privacy-policy">Privacy policy</Link></p>
+        <p>A necessary cookie remembers your choice for up to 180 days. With permission, we remember theme and sound preferences and use Google Analytics to understand website visits. Choose Required only to decline optional cookies. Change your choice anytime in Cookie settings. <Link to="/privacy-policy">Privacy policy</Link></p>
       </div>
       <div className="cookie-actions">
-        <button type="button" onClick={()=>save(true)}>Accept all</button>
-        <button type="button" onClick={()=>save(false)}>Required only</button>
+        <button type="button" onClick={()=>save(true,true)}>Accept all</button>
+        <button type="button" onClick={()=>save(false,false)}>Required only</button>
         <button type="button" className="cookie-manage" onClick={openSettings}>Manage preferences <ArrowRight size={16} aria-hidden="true"/></button>
       </div>
     </section>}
     <dialog ref={dialog} className="cookie-dialog" aria-labelledby="cookie-dialog-title" onClose={()=>setManaging(false)}>
       <h2 id="cookie-dialog-title">Cookie preferences</h2>
-      <p>Choose whether this site may remember your settings on this device.</p>
+      <p>Choose which optional settings and analytics to allow.</p>
       <div className="cookie-option"><strong>Required cookies</strong><span>Always on</span><p>Remembers your consent choice for up to 180 days.</p></div>
       <div className="cookie-option"><label><input type="checkbox" checked={draft} onChange={e=>setDraft(e.target.checked)}/> Preferences</label><p>Remembers your theme and city sound settings across visits. Theme stays set in the current tab without this option.</p></div>
-      <div className="cookie-actions"><button type="button" onClick={()=>save(draft)}>Save choices</button>
-        <button type="button" onClick={()=>save(false)}>Required only</button>
+      <div className="cookie-option"><label><input type="checkbox" checked={draftAnalytics} onChange={e=>setDraftAnalytics(e.target.checked)}/> Analytics</label><p>Allows Google Tag Manager and Google Analytics to measure website visits.</p></div>
+      <div className="cookie-actions"><button type="button" onClick={()=>save(draft,draftAnalytics)}>Save choices</button>
+        <button type="button" onClick={()=>save(false,false)}>Required only</button>
         <button type="button" onClick={()=>setManaging(false)}>Cancel</button></div>
     </dialog>
   </Consent.Provider>;

@@ -9,7 +9,7 @@
         const saved = consent && JSON.parse(decodeURIComponent(consent.slice('askreativ-consent='.length)));
         const sessionTheme = sessionStorage.getItem('askreative-session-theme');
         const day = sessionTheme ? sessionTheme === 'day' :
-          saved?.version === 1 && saved.preferences === true && localStorage.getItem('askreative-theme') === 'day';
+          [1, 2].includes(saved?.version) && saved.preferences === true && localStorage.getItem('askreative-theme') === 'day';
         document.documentElement.classList.toggle('dark', !day);
         document.documentElement.style.colorScheme = day ? 'light' : 'dark';
       } catch {}
