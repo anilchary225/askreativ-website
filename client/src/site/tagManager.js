@@ -1,4 +1,4 @@
-const CONTAINER_ID="GTM-MVZVZPPG";
+const CONTAINER_ID="GTM-W5RT7HL2";
 let loaded=false;
 
 export function syncTagManager(allowed){
