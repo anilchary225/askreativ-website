@@ -1,7 +1,7 @@
 @import "tailwindcss" source(none);
 @source "./CityHero.jsx";
 
-/* Sampled from the supplied ASKreativ wordmark and baseline. */
+/* Sampled from the supplied AsKreativ wordmark and baseline. */
 :root {
   --brand-blue: #223d96;
   --brand-indigo: #263073;

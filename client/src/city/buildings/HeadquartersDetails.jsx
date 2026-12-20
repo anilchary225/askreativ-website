@@ -11,7 +11,7 @@ const range = count => Array.from({ length: count }, (_, i) => i);
 
 export function Sign() {
   return (
-    <group position={[0, 52.85, 15.32]} name="ASKreativ Global Solutions sign">
+    <group position={[0, 52.85, 15.32]} name="AsKreativ Global Solutions sign">
       <Block position={[0,0,0]} size={[25,4.95,.32]} color="#25334a" />
       <Block position={[0,0,.17]} size={[24.76,4.71,.06]}>
         <meshBasicMaterial color="#eef1f5" toneMapped={false} />

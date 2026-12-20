@@ -21,7 +21,7 @@ function dashboard(b,index) {
   const colors=[accent,"#eadfbe","#659cdf","#d97988"];
   const dark="#111c30";
   box(0,0,1200,424,dark);
-  text("ASKREATIVE   /   "+b.name.toUpperCase(),48,76,25,accent);
+  text("AsKreativ   /   "+b.name.toUpperCase(),48,76,25,accent);
   text(b.services[index].title,48,205,64);
   text("Tap for next topic   →",48,285,30,"#becada");
   for(let i=0;i<3;i++)box(48+i*63,350,51,8,i===index?accent:"#435477",4);

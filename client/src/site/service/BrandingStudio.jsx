@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Eye, Grid, Layers, Package, CreditCard, Sparkles } from "lucide-react";
 
 const palettes = [
-  { id: "ask", name: "ASKreativ Cobalt", primary: "#223d96", accent: "#f25e23", bg: "#f6f7fb", ink: "#101838" },
+  { id: "ask", name: "AsKreativ Cobalt", primary: "#223d96", accent: "#f25e23", bg: "#f6f7fb", ink: "#101838" },
   { id: "forest", name: "Botanical Earth", primary: "#1b4d3e", accent: "#d97742", bg: "#f5f3ee", ink: "#18241f" },
   { id: "charcoal", name: "Editorial Gold", primary: "#17181d", accent: "#c99738", bg: "#f7f5f0", ink: "#17181d" },
   { id: "indigo", name: "Tech Mint", primary: "#2d2a7a", accent: "#12b886", bg: "#f3f5ff", ink: "#15143b" },

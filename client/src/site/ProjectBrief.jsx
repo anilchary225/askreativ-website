@@ -41,7 +41,7 @@ export default function ProjectBrief({defaultService=""}){
   const review=step===questions.length;
   const lines=[["Name",data.Name],["Business",data.Business],["Reply by",data.Method],[data.Method,data[data.Method]],["Service",serviceName],["Challenge",data.Challenge],["Budget",data.Budget],["Timing",data.Timing]].filter(([,v])=>v.trim());
   const draft=lines.map(([k,v])=>k+" — "+v.trim()).join("\n");
-  const whatsapp="https://wa.me/"+site.whatsapp.replace(/\D/g,"")+"?"+new URLSearchParams({text:"Hi ASKreativ, here is my project enquiry.\n\n"+draft+"\n\nI agree to ASKreativ using these details to respond to my enquiry."});
+  const whatsapp="https://wa.me/"+site.whatsapp.replace(/\D/g,"")+"?"+new URLSearchParams({text:"Hi AsKreativ, here is my project enquiry.\n\n"+draft+"\n\nI agree to AsKreativ using these details to respond to my enquiry."});
   function next(e){
     e.preventDefault();
     if(current?.[3]&&!data[current[1]].trim())return;
@@ -90,7 +90,7 @@ export default function ProjectBrief({defaultService=""}){
                 <tbody>{lines.map(([k,v])=><tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
               </table>
               <label className="brief-consent"><input type="checkbox" checked={consent} onChange={e=>setConsent(e.target.checked)}/>
-                <span>I agree to ASKreativ using these details to respond to my enquiry. <Link to="/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy policy</Link></span>
+                <span>I agree to AsKreativ using these details to respond to my enquiry. <Link to="/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy policy</Link></span>
               </label>
               <div className="chat-actions">
                 <button type="button" onClick={()=>{setConsent(false);setStatus("");setStep(0);}}><ArrowLeft size={16}/> Edit</button>

@@ -239,7 +239,7 @@ function FAQ(){
 export function CompactFooter(){
   return <footer className="journey-footer journey-end">
     <DigitFireCanvas/>
-    <div className="footer-main"><div><img src="/askreativ-logo.webp" width="882" height="152" alt="ASKreativ Global Solutions"/><p>Hyderabad, India</p>
+    <div className="footer-main"><div><img src="/askreativ-logo.webp" width="882" height="152" alt="AsKreativ Global Solutions"/><p>Hyderabad, India</p>
       <a href="mailto:helloaskreativ@gmail.com"><Mail size={16} aria-hidden="true"/> helloaskreativ@gmail.com</a>
       <a href="tel:+919666976611"><Phone size={16} aria-hidden="true"/> +91 96669 76611</a>
     </div>
@@ -250,7 +250,7 @@ export function CompactFooter(){
       <p>Tell us what you want to improve.</p>
       <Link to="/#enquiry">Start an enquiry <ArrowUpRight size={16} aria-hidden="true"/></Link>
     </div></div>
-    <div><small>© {new Date().getFullYear()} ASKreativ Global Solutions</small><CookieSettingsButton/><a href="#top" onClick={e=>{e.preventDefault();window.scrollTo({top:0,behavior:"smooth"});}}>Back to top <ArrowUp size={14}/></a></div>
+    <div><small>© {new Date().getFullYear()} AsKreativ Global Solutions</small><CookieSettingsButton/><a href="#top" onClick={e=>{e.preventDefault();window.scrollTo({top:0,behavior:"smooth"});}}>Back to top <ArrowUp size={14}/></a></div>
   </footer>;
 }
 

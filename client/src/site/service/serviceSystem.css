@@ -1345,7 +1345,7 @@
   color: var(--svc-muted);
 }
 
-/* Why ASKreativ */
+/* Why AsKreativ */
 .svc-why-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -3357,7 +3357,7 @@
   margin: 16px auto 0;
 }
 
-/* Liquid Wave-Fill Hover Effect on Why ASKreativ Cards */
+/* Liquid Wave-Fill Hover Effect on Why AsKreativ Cards */
 .svc-why-card {
   position: relative;
   overflow: hidden;

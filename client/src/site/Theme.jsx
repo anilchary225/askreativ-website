@@ -52,7 +52,7 @@ export function ThemeToggle({className="tour-circle"}) {
 export function SiteHeader({serviceName}){
   const {setNight}=useTheme();
   return <header className="site-header">
-    <Link to="/#home" aria-label="ASKreativ home"><img src="/askreativ-logo.webp" width="882" height="152" alt="ASKreativ Global Solutions"/></Link>
+    <Link to="/#home" aria-label="AsKreativ home"><img src="/askreativ-logo.webp" width="882" height="152" alt="AsKreativ Global Solutions"/></Link>
     {serviceName && <span className="site-header-service">{serviceName}</span>}
     <div className="theme-controls">
       <div className="theme-shortcuts" aria-label="Theme shortcuts">

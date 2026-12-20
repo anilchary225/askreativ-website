@@ -122,7 +122,7 @@ export const appsServiceData = {
     ],
   },
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "UI/UX craft backed by full-stack engineering",
     points: [
       { title: "UX-first mobile builds", detail: "We never skip wireframing and prototyping—fixing a flow in design costs 10x less than rewriting native code." },

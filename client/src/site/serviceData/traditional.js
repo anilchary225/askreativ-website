@@ -147,7 +147,7 @@ export const traditionalServiceData = {
     ],
   },
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "One team for your street presence and your digital funnel",
     points: [
       { title: "Print + digital together", detail: "Your hoarding, brochure, and website landing page are designed by the same team so the message never breaks." },

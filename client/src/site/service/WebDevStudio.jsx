@@ -256,7 +256,7 @@ export default function WebDevStudio() {
               <div className="web-compare-head">
                 <div>
                   <strong>Before &amp; After Usability Comparison</strong>
-                  <small>Compare a cluttered template against structured ASKreativ UX</small>
+                  <small>Compare a cluttered template against structured AsKreativ UX</small>
                 </div>
                 <div className="svc-segmented" role="group" aria-label="Usability comparison view">
                   {[
@@ -291,7 +291,7 @@ export default function WebDevStudio() {
 
                 {compareMode !== "before" && (
                   <div className="web-compare-layer web-compare-after">
-                    <span className="web-compare-label">After · ASKreativ UX</span>
+                    <span className="web-compare-label">After · AsKreativ UX</span>
                     <ul>
                       <li>Focused 3-link header + direct enquiry CTA</li>
                       <li>Clear 5-second offer headline &amp; proof</li>
@@ -318,7 +318,7 @@ export default function WebDevStudio() {
                     <div className="web-perf-meta">
                       <span>{m.label}</span>
                       <span>
-                        <em>Template: {m.template}</em> → <strong>ASKreativ: {m.custom}</strong>
+                        <em>Template: {m.template}</em> → <strong>AsKreativ: {m.custom}</strong>
                       </span>
                     </div>
                     <div className="web-perf-bars">

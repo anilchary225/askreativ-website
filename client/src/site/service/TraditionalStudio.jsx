@@ -105,7 +105,7 @@ export default function TraditionalStudio() {
 
               <div className="trad-canvas">
                 <div className="trad-canvas-copy">
-                  <span className="trad-brand-pill">ASKREATIV · HYDERABAD</span>
+                  <span className="trad-brand-pill">AsKreativ · HYDERABAD</span>
                   <h3>{headline}</h3>
                   {formatId === "brochure" && (
                     <p>

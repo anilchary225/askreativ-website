@@ -451,7 +451,7 @@ export default function CityScene({ paused,facadeReady,area,route,openOffice,arr
       frameloop={paused || (reducedMotion && !drive && !speaking) ? "demand" : "always"}
       gl={{ antialias: true, powerPreference: "high-performance" }}
       camera={{ position: startOfFlyover.toArray(), fov: 40, near: .5, far: 1800 }}
-      aria-label="Interactive aerial map of nine Askreative City buildings"
+      aria-label="Interactive aerial map of nine AsKreativ City buildings"
     >
       <Suspense fallback={null}>
         <CityLights night={night} />

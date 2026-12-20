@@ -181,8 +181,8 @@ function RoofFeature({ style, y, color }) {
 
 const headquarters = {
   id: "headquarters",
-  name: "ASKreativ headquarters",
-  description: "The central office connects ASKreativ’s strategy, design, marketing, and technology teams.",
+  name: "AsKreativ headquarters",
+  description: "The central office connects AsKreativ’s strategy, design, marketing, and technology teams.",
   icon: "◆",
   hue: "blue",
 };
@@ -198,7 +198,7 @@ const Headquarters = memo(function Headquarters({ active, available, onSelect })
         role="button"
         tabIndex={available ? 0 : -1}
         aria-hidden={available ? undefined : true}
-        aria-label="ASKreativ headquarters, 16 floors"
+        aria-label="AsKreativ headquarters, 16 floors"
         aria-pressed={active}
         onClick={available ? onSelect : undefined}
         onKeyDown={available ? (event) => {
@@ -208,7 +208,7 @@ const Headquarters = memo(function Headquarters({ active, available, onSelect })
           }
         } : undefined}
       >
-        <title>ASKreativ headquarters</title>
+        <title>AsKreativ headquarters</title>
         <ellipse cx="8" cy="14" rx="115" ry="44" fill="#515b52" opacity=".23" filter="url(#ground-shadow)" />
         <path d="M-109 4 0-51 109 4 0 59Z" fill="#f7f5e9" stroke="#abb6a4" strokeWidth="1.4" />
         <path d="M-109 4v7L0 67l109-56V4L0 59Z" fill="#bcc3b3" />
@@ -232,13 +232,13 @@ const Headquarters = memo(function Headquarters({ active, available, onSelect })
         <path d={`M-29 ${top - 10} 0 ${top - 25} 29 ${top - 10} 0 ${top + 5}Z`} fill="#6b898b" stroke="#d4e4dc" strokeWidth="2" />
         <path d={`M0 ${top - 10}v-24`} stroke="#3e6265" strokeWidth="1.8" />
         <circle cy={top - 34} r="2.3" fill="#ed9272" />
-        <text className="hq-sign" x="-56" y="-33" transform="matrix(1 .47 0 1 0 0)">ASKREATIV</text>
+        <text className="hq-sign" x="-56" y="-33" transform="matrix(1 .47 0 1 0 0)">AsKreativ</text>
         <path d="M-61-13 0 17l61-30v17L0 34-61 4Z" fill="#638184" />
         <path d="M-14 13 0 20l14-7v15L0 35-14 28Z" fill="#c9dcd5" stroke="#e5ede4" />
         <path d="M-39 9 0 28 39 9 0 5Z" fill="#fdf6e5" stroke="#c9c4ad" />
         <path d="M-28 15 0 28l28-13" fill="none" stroke="#bc765c" strokeWidth="1.8" />
         <path d="M-22 34 0 45l22-11M-22 37 0 48l22-11" fill="none" stroke="#899993" strokeWidth="1.4" />
-        <text y="78" textAnchor="middle" className="hq-caption">ASKREATIV HEADQUARTERS</text>
+        <text y="78" textAnchor="middle" className="hq-caption">AsKreativ HEADQUARTERS</text>
       </g>
     </g>
   );
@@ -357,7 +357,7 @@ export default function ServiceSkyline() {
     <section
       className="skyline-section"
       id="services"
-      aria-label="Interactive ASKreativ services"
+      aria-label="Interactive AsKreativ services"
       onKeyDown={(event) => {
         if (event.key === "Escape" && focused) {
           event.preventDefault();
@@ -397,7 +397,7 @@ export default function ServiceSkyline() {
               <filter id="ground-shadow" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="5" /></filter>
             </defs>
             <StreetLayer />
-            {/* Fine routes tie every service office to the central ASKreativ tower. */}
+            {/* Fine routes tie every service office to the central AsKreativ tower. */}
             <g className="service-routes" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
               <path d="M160 244 300 260 440 328 535 352" /><path d="M370 188 430 205 535 325" />
               <path d="M830 151 770 205 665 325" /><path d="M1040 244 900 260 760 328 665 352" />

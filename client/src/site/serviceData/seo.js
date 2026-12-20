@@ -273,7 +273,7 @@ export const seoServiceData = {
   },
 
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "Honest SEO without black-box promises",
     points: [
       {

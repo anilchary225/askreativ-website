@@ -121,7 +121,7 @@ export const aiServiceData = {
     ],
   },
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "Automation grounded in real business operations",
     points: [
       { title: "No hype, real guardrails", detail: "We never deploy unconstrained bots that guess prices—every flow has strict boundaries and human fallback." },

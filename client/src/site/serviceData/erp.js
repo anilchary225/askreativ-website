@@ -122,7 +122,7 @@ export const erpServiceData = {
     ],
   },
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "Built for usability, not bloated enterprise complexity",
     points: [
       { title: "No per-seat surprise fees", detail: "Custom systems built for your business don’t penalise you every time you hire a new team member." },

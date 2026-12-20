@@ -98,7 +98,7 @@ export const webServiceData = {
     eyebrow: "How we solve it",
     heading: "UI/UX design and engineering under one roof",
     summary:
-      "Designing screens in isolation from development creates handoff delays and broken interactions. At ASKreativ, user research, wireframing, UI design, and frontend/backend engineering happen in one continuous workflow.",
+      "Designing screens in isolation from development creates handoff delays and broken interactions. At AsKreativ, user research, wireframing, UI design, and frontend/backend engineering happen in one continuous workflow.",
     pillars: [
       {
         title: "Research before pixels",
@@ -298,7 +298,7 @@ export const webServiceData = {
   },
 
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "Built for long-term ownership, not agency lock-in",
     points: [
       {

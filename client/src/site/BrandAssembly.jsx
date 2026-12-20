@@ -89,7 +89,7 @@ export default function BrandAssembly(){
           </g>
         </g>
       </svg>}
-      <img className="draw-original" src="/askreativ-logo.webp" width="882" height="152" alt="ASKreativ Global Solutions"/>
+      <img className="draw-original" src="/askreativ-logo.webp" width="882" height="152" alt="AsKreativ Global Solutions"/>
     </div>
   </div>;
 }

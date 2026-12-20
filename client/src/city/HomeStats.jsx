@@ -41,7 +41,7 @@ function Metric({ value, label }) {
 
 export default function HomeStats() {
   return <section id="stats" className="home-stats" aria-labelledby="stats-title">
-    <h2 id="stats-title">ASKreativ Global Solutions in numbers</h2>
+    <h2 id="stats-title">AsKreativ Global Solutions in numbers</h2>
     <dl>{stats.map(([value,label]) => <Metric key={label} value={value} label={label}/>)}</dl>
   </section>;
 }

@@ -24,7 +24,7 @@ function content(page){
   const intro=page.path?metadata[page.id||page.path][1]:"Find the page you need in our sitemap.";
   const links=routes.filter(p=>p!==page).map(p=>'<a href="'+p.path+'">'+escape(p.name)+'</a>');
   const sections=[...(policies[page.path]||[])];
-  if(home)sections.push(["What does ASKreativ do?", "Our Hyderabad team combines design, marketing and technology to help businesses attract customers and manage enquiries."]);
+  if(home)sections.push(["What does AsKreativ do?", "Our Hyderabad team combines design, marketing and technology to help businesses attract customers and manage enquiries."]);
   if(data)sections.push(answers[page.id].slice(0,2),["What does this service include?",data.scope.items.map(item=>item.title).join(", ")+"."],
     ["How does the project work?",data.approach.summary],["How do we measure results?",answers[page.id][2]]);
   if(page.path==="/contact")sections.push(["How can I get a project estimate?","Share your goal, current website, timing and budget with our team by email or phone."]);

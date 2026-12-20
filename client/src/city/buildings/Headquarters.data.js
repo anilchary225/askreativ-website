@@ -1,7 +1,7 @@
 export default {
   "id": "hq",
-  "name": "Askreative HQ",
-  "description": "The central home of Askreative’s IT, design, and marketing teams.",
+  "name": "AsKreativ HQ",
+  "description": "The central home of AsKreativ’s IT, design, and marketing teams.",
   "position": [
     0,
     0,

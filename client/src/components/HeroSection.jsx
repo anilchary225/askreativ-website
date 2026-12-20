@@ -257,7 +257,7 @@ export default function HeroSection() {
       {/* Floating Glass Pill Navbar */}
       <nav className={`floating-navbar ${introReady ? "is-visible" : ""}`} aria-label="Primary Navigation">
         <a href="#home" className="nav-brand">
-          ASKREATIV
+          AsKreativ
         </a>
         <div className="nav-links">
           <a href="#home">Home</a>

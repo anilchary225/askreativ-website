@@ -1,5 +1,5 @@
 export const introductions = {
-  hq: "Welcome to Askreative. We design brands, build digital products and help businesses reach customers. Which team would you like to hear about?",
+  hq: "Welcome to AsKreativ. We design brands, build digital products and help businesses reach customers. Which team would you like to hear about?",
   ai: "We automate routine tasks so your team can spend more time helping customers. Where could you use a hand?",
   branding: "We give your business a recognisable look, from your logo to your ads. What would you like to design?",
   erp: "We connect orders, customer records and daily tasks in one system. Which part of your business should we explore?",

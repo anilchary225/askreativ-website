@@ -31,7 +31,7 @@ class SceneErrorBoundary extends Component {
   }
 
   componentDidCatch(error) {
-    console.error("Askreative City could not start its 3D renderer.", error);
+    console.error("AsKreativ City could not start its 3D renderer.", error);
   }
 
   render() {
@@ -196,8 +196,8 @@ export default function CityHero({children}) {
     return ()=>observer.disconnect();
   },[]);
   return (<>
-    <section ref={hero} id="home" className={home?"city-hero":"city-hero map-open"} aria-label="Askreative City" aria-busy={!ready && !unavailable}>
-      {!home && <h1 className="sr-only">ASKreativ city map</h1>}
+    <section ref={hero} id="home" className={home?"city-hero":"city-hero map-open"} aria-label="AsKreativ City" aria-busy={!ready && !unavailable}>
+      {!home && <h1 className="sr-only">AsKreativ city map</h1>}
       {!home && !ready && <div className="city-status" role="status">
         {unavailable ? "The 3D city could not load. Check that WebGL is enabled and reload." : "Loading city…"}
       </div>}

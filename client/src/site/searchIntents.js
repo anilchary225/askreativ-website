@@ -6,14 +6,14 @@ export const searchIntents = {
   branding: {
     keywords: ["branding agency Hyderabad", "logo design for a new business", "brand identity design Hyderabad"],
     questions: [
-      ["What does a branding agency in Hyderabad help with?", "ASKreativ helps businesses define their visual identity through logo design, colours, typography and brand guidelines for use across print and digital channels."],
+      ["What does a branding agency in Hyderabad help with?", "AsKreativ helps businesses define their visual identity through logo design, colours, typography and brand guidelines for use across print and digital channels."],
       ["Do I need a full brand identity or just a logo?", "A logo gives you a recognisable mark. A brand identity also defines colours, type and usage rules, which help your team keep packaging, signs and websites consistent."],
     ],
   },
   web: {
     keywords: ["website development company Hyderabad", "business website design Hyderabad", "UI UX design for websites"],
     questions: [
-      ["Can ASKreativ redesign my business website in Hyderabad?", "Yes. We can review the existing site, design the main customer journey and build responsive pages around your services and enquiry process."],
+      ["Can AsKreativ redesign my business website in Hyderabad?", "Yes. We can review the existing site, design the main customer journey and build responsive pages around your services and enquiry process."],
       ["What should I prepare for a website design quote?", "Share your current website, the pages or features you need, your audience and your target launch date. We use these details to scope design, development and testing."],
     ],
   },
@@ -62,7 +62,7 @@ export const searchIntents = {
 };
 
 export const homeSearchQuestions = [
-  ["agency-hyderabad", "What services does ASKreativ offer in Hyderabad?", "ASKreativ brings together branding, website and mobile app development, SEO, digital and traditional marketing, ERP and AI automation."],
-  ["business-growth", "Who can help my business get more online enquiries?", "Start by checking how customers find your business and what happens when they enquire. ASKreativ can help with search visibility, campaigns, website design and follow-up workflows."],
+  ["agency-hyderabad", "What services does AsKreativ offer in Hyderabad?", "AsKreativ brings together branding, website and mobile app development, SEO, digital and traditional marketing, ERP and AI automation."],
+  ["business-growth", "Who can help my business get more online enquiries?", "Start by checking how customers find your business and what happens when they enquire. AsKreativ can help with search visibility, campaigns, website design and follow-up workflows."],
   ["project-start", "How do I get a quote for a digital project?", "Share your goal, current tools or website, timing and budget if known in the project enquiry form. You can review the brief and send it through WhatsApp."],
 ];

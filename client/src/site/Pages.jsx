@@ -37,7 +37,7 @@ function PageContent({page}){
     {sections.map(([q,a],i)=><section id={"section-"+(i+1)} key={q}>
       <h2>{q}</h2><p>{a}</p>
     </section>)}
-    <Link className="site-action" to="/contact">Contact ASKreativ <ArrowUpRight size={16}/></Link>
+    <Link className="site-action" to="/contact">Contact AsKreativ <ArrowUpRight size={16}/></Link>
   </div>;
   switch(page.path){
     case "/contact": return <section><Contact/></section>;
@@ -45,7 +45,7 @@ function PageContent({page}){
       <h2>Where can I find company information?</h2><p>Browse our contact details, policies and project guidelines.</p><PageLinks/>
       <h2>What can I explore on the homepage?</h2><p>Jump to our company overview, process, examples or enquiry form.</p>
       <nav className="page-links"><Link to="/#stats">Company figures</Link><Link to="/#clients">Our clients</Link><Link to="/#challenges">Business challenges</Link><Link to="/#about">About us</Link><JourneyLinks/></nav>
-      <h2>Which services does ASKreativ offer?</h2><p>Explore our design, development, marketing and automation services.</p><div className="site-rows">{services.map(item=>
+      <h2>Which services does AsKreativ offer?</h2><p>Explore our design, development, marketing and automation services.</p><div className="site-rows">{services.map(item=>
         <Link key={item.id} to={item.path}>{item.name} <ArrowUpRight size={16}/></Link>)}</div></section>;
     default: return <Link className="site-link" to="/sitemap">Find a page</Link>;
   }

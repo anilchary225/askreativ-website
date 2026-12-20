@@ -351,7 +351,7 @@ export function ChallengesSection({ data }) {
             </div>
             <div className="svc-detail-divider" aria-hidden="true" />
             <div className="svc-detail-block svc-detail-solution">
-              <small>How ASKreativ solves it</small>
+              <small>How AsKreativ solves it</small>
               <p>{current.deliverable}</p>
             </div>
           </motion.div>
@@ -375,7 +375,7 @@ export function ApproachSection({ data }) {
           transition={{ duration: 0.42 }}
         >
           <span className="svc-eyebrow">{approach.eyebrow}</span>
-          <h2>How does ASKreativ approach the work?</h2>
+          <h2>How does AsKreativ approach the work?</h2>
           <p>{approach.summary}</p>
         </motion.div>
         <div className="svc-pillars">
@@ -728,7 +728,7 @@ export function WhySection({ data }) {
       <div className="svc-shell">
         <div className="svc-section-head">
           <span className="svc-eyebrow">{whyAskreativ.eyebrow}</span>
-          <h2>Why choose ASKreativ for this work?</h2>
+          <h2>Why choose AsKreativ for this work?</h2>
           <p>We connect the work to your business goals and agree on how to review progress with your team.</p>
         </div>
         <div className="svc-why-grid">

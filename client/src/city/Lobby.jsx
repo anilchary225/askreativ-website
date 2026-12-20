@@ -90,7 +90,7 @@ function Exhibit({b,topic}) {
       <BoxBatch color={steel} boxes={sides.map(s=>[s*1.32,.36,.3,.12,.72,1])}/>
       {range(9).map(i=><Block key={i} position={[(i%3-1)*.61,.82+(i===4?.5:.2),.3+(Math.floor(i/3)-1)*.34]}
         size={[.42,i===4?1:.4,.26]} color={i===4?c:"#ede2cd"}/>)}
-      <Panel title="ASKREATIVE CITY" position={[0,2.47,-.48]} width={3.3} height={.53} color={c}/>
+      <Panel title="AsKreativ CITY" position={[0,2.47,-.48]} width={3.3} height={.53} color={c}/>
     </>;
     case "ai": return <>
       <Block position={[0,.39,.25]} size={[2.48,.78,1.2]} color={steel}/>
@@ -176,7 +176,7 @@ export default function Lobby({office,openOffice,atReception,speech,building:b,t
         {s>0 && <Workstation {...staff} x={2.02} z={-3.94} angle={-1.17} person={person}/>}
         <Workstation {...staff} x={s*3.73} z={3.11} angle={s*3.87} laptop person={s<0?(person+2)%4:(person+3)%4}/>
         <group position={[s*3.8,2.05,5.48]} rotation-y={Math.PI}>
-          <Screen x={0} y={0} z={0} w={1.97} h={1.25} color={s<0?c:stone} title={s<0?"ASKREATIVE":label}/>
+          <Screen x={0} y={0} z={0} w={1.97} h={1.25} color={s<0?c:stone} title={s<0?"AsKreativ":label}/>
         </group>
       </group>)}
       <Block position={[0,h-.25,5.58]} size={[3.15,.5,.15]} color={wall}/>

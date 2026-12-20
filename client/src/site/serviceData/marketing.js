@@ -273,7 +273,7 @@ export const marketingServiceData = {
   },
 
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "Marketing accountable to real enquiries",
     points: [
       {
@@ -311,7 +311,7 @@ export const marketingServiceData = {
       "Yes. Strategy, ad copywriting, static/carousel creatives, and campaign setup are all handled by our team.",
     ],
     [
-      "Who pays for the ad spend—ASKreativ or us?",
+      "Who pays for the ad spend—AsKreativ or us?",
       "You pay Google and Meta directly using your own billing method inside your own ad accounts, so you have 100% visibility into every rupee spent.",
     ],
     [

@@ -14,7 +14,7 @@ export const guides = {
     together:"A website form captures an enquiry. Automation routes it to a sales rep and records the next step in the CRM."
   },
   hq: {
-    hello:"Welcome to Askreative. Are you looking to build a product, reach more people or simplify your operations?",
+    hello:"Welcome to AsKreativ. Are you looking to build a product, reach more people or simplify your operations?",
     example:"A launch can bring together a new identity, a website and a campaign that directs people to the right page.",
     start:"Tell us who you want to reach, what they should be able to do and where the current experience falls short.",
     teams:["Technology","Marketing","Design"],

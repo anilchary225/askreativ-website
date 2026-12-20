@@ -6,11 +6,11 @@ const keywordScenarios = [
   {
     id: "web-hyd",
     query: "website development company in hyderabad",
-    title: "Website Development & UI/UX Services in Hyderabad | ASKreativ",
+    title: "Website Development & UI/UX Services in Hyderabad | AsKreativ",
     url: "https://www.askreativ.in › website-development-services-hyderabad",
     snippet:
       "Custom responsive websites, UI/UX wireframing, CMS, and fast mobile builds for growing businesses. Book a consultation in Hyderabad.",
-    localTitle: "ASKreativ Global Solutions",
+    localTitle: "AsKreativ Global Solutions",
     localMeta: "Web Design & Digital Agency · Hyderabad, Telangana",
     localAction: "Website · Directions · Call +91 96669 76611",
     intent: "High commercial intent (service + city)",
@@ -18,11 +18,11 @@ const keywordScenarios = [
   {
     id: "erp-mfg",
     query: "custom erp software for small manufacturing",
-    title: "Custom ERP, Inventory & Billing Systems for Operations | ASKreativ",
+    title: "Custom ERP, Inventory & Billing Systems for Operations | AsKreativ",
     url: "https://www.askreativ.in › erp-management-systems-hyderabad",
     snippet:
       "Connect sales orders, stock levels, procurement, and invoicing in one role-based dashboard built around your workflow.",
-    localTitle: "ASKreativ ERP & Systems Team",
+    localTitle: "AsKreativ ERP & Systems Team",
     localMeta: "Business Software & CRM Integration · Hyderabad",
     localAction: "Request Process Audit · View Modules",
     intent: "Solution-aware B2B buyer",

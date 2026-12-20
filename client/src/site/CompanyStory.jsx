@@ -103,7 +103,7 @@ export default function CompanyStory(){
     <section id="about" className="company-about" aria-labelledby="about-title">
       <div className="company-layout">
         <div className="company-copy">
-          <h2 id="about-title">About ASKreativ Global Solutions</h2>
+          <h2 id="about-title">About AsKreativ Global Solutions</h2>
           <p>We’re a design, marketing and technology team based in Hyderabad. We work with businesses across education, retail, healthcare and other industries.</p>
           <p>If your ads bring visitors but few enquiries, we look at the promise in the ad, the page it opens and who answers the request. That tells us whether to change the message, simplify the website or automate a follow-up.</p>
           <PrincipleTabs/>

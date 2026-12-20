@@ -274,7 +274,7 @@ export const brandingServiceData = {
   },
 
   whyAskreativ: {
-    eyebrow: "Why ASKreativ",
+    eyebrow: "Why AsKreativ",
     heading: "Designed to work across web, print, and marketing",
     points: [
       {

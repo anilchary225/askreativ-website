@@ -2,7 +2,7 @@
 export const policies = {
   "/privacy-policy": [
     ["What happens when I prepare an enquiry?", "The project form builds a draft in your browser using your name, preferred contact details, service and message. You can also include your business, budget and timing."],
-    ["When does ASKreativ receive my details?", "Preparing or copying a draft does not send it to ASKreativ. Opening WhatsApp passes the draft to WhatsApp, where you can review and send it to ASKreativ."],
+    ["When does AsKreativ receive my details?", "Preparing or copying a draft does not send it to AsKreativ. Opening WhatsApp passes the draft to WhatsApp, where you can review and send it to AsKreativ."],
     ["How are enquiries used?", "The details you send help our team understand your request, contact you and discuss a possible project. Leave out passwords, payment details and personal records belonging to customers."],
     ["What does this site store on my device?", "A necessary cookie remembers your cookie choice for up to 180 days. If you allow preferences, local storage remembers your day or night theme and city sound setting. Use Cookie settings in the footer to change your choice or clear site data in your browser."],
     ["How is website analytics used?", "If you allow analytics, Google Tag Manager can load Google Analytics to measure website visits and interactions. Google may use cookies and process technical information such as device and browser details. You can withdraw permission through Cookie settings in the footer."],
@@ -10,7 +10,7 @@ export const policies = {
     ["How can I ask about my information?", "Email helloaskreativ@gmail.com to ask about access, correction, retention or deletion of an enquiry. Include the address you used and the approximate date so the team can locate the conversation."]
   ],
   "/terms-and-conditions": [
-    ["What do these terms cover?", "These terms describe use of the ASKreativ Global Solutions website, service guides, interactive city and sample tools. A separate agreement sets the terms of any commissioned work."],
+    ["What do these terms cover?", "These terms describe use of the AsKreativ Global Solutions website, service guides, interactive city and sample tools. A separate agreement sets the terms of any commissioned work."],
     ["Does an enquiry start a project?", "Sending a brief starts a conversation. Confirm the scope, timeline, fees, payment milestones and approval process in writing before committing to work."],
     ["Can I rely on the figures in the demos?", "Sample campaigns, bookings and calculations illustrate how a feature works. They do not place real orders, reserve appointments or guarantee revenue, rankings or leads."],
     ["Can I reuse material from the site?", "Ask for permission before republishing artwork, copy or brand assets unless you already have the right to use them. Client names and logos belong to their respective owners."],
